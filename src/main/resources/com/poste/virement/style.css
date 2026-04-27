@@ -1,0 +1,34 @@
+
+.buttonMenu
+{
+-fx-background-color :  #404e67;
+-fx-text-fill : #FFFFFF;
+}
+.buttonMenu:hover{
+-fx-background-color : #5d6c87;
+-fx-text-fill : #FFFFFF;
+}
+.btnSelected
+{
+-fx-background-color : #5d6c87;
+-fx-text-fill : #FFFFFF;
+}
+.labelMenu{
+-fx-background-color: #154270;
+-fx-text-fill : #FFFFFF;
+}
+.header{
+-fx-border-radius: 25px;
+}
+.search{
+-fx-background-color:  #EBE2E2;
+ -fx-border-color: #FFFFFF;
+ -fx-border-radius: 2em;
+}
+.logo{
+-fx-border-radius: 10em;
+}
+.error{
+-fx-border-color:red;
+-fx-border-width:2px
+}

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" onMouseClicked="#rowClicked" prefHeight="691.0" prefWidth="837.0" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.poste.virement.ListeFileVir">
+   <children>
+      <Button fx:id="btnValider" layoutX="25.0" layoutY="404.0" mnemonicParsing="false" onAction="#handleButtonAction" prefHeight="25.0" prefWidth="217.0" text="valider" />
+      <Button fx:id="btnAnnuler" layoutX="325.0" layoutY="404.0" mnemonicParsing="false" onAction="#handleButtonAction" prefHeight="25.0" prefWidth="217.0" text="annuler" />
+      <TableView fx:id="tableView" layoutX="9.0" prefHeight="478.0" prefWidth="827.0" AnchorPane.topAnchor="0.0">
+        <columns>
+          <TableColumn fx:id="numCompte" prefWidth="170.0" text="RIP / RIB" />
+            <TableColumn fx:id="nomprenom" prefWidth="153.0" text="nom prenom" />
+            <TableColumn fx:id="Montant" minWidth="0.0" prefWidth="109.0" text="Montant" />
+            <TableColumn fx:id="motif" prefWidth="108.0" text="Motif" />
+            <TableColumn fx:id="refDossierPaiment" minWidth="0.0" prefWidth="143.0" text="ref dossier du paiment" />
+            <TableColumn fx:id="update" prefWidth="143.0" text="update" />
+        </columns>
+      </TableView>
+      <Text layoutX="14.0" layoutY="506.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Montant a verser :" wrappingWidth="122.802734375" />
+      <Button fx:id="btnEdit" layoutX="604.0" layoutY="489.0" mnemonicParsing="false" onAction="#handleButtonAction" text="confirmer les modification" />
+      <Text fx:id="montantVerser" layoutX="122.0" layoutY="506.0" strokeType="OUTSIDE" strokeWidth="0.0" />
+      <Text layoutX="302.0" layoutY="506.0" strokeType="OUTSIDE" strokeWidth="0.0" text="montant saisie :" wrappingWidth="99.13671875" />
+      <Text layoutX="14.0" layoutY="555.0" strokeType="OUTSIDE" strokeWidth="0.0" text="nombre totale de viremenet :" wrappingWidth="160.16015625" />
+      <Text fx:id="nbrTotaleVirement" layoutX="186.0" layoutY="555.0" strokeType="OUTSIDE" strokeWidth="0.0" />
+      <Button fx:id="uploadF1" layoutX="153.0" layoutY="586.0" mnemonicParsing="false" onMouseClicked="#uploadF" prefHeight="25.0" prefWidth="217.0" text="upload File" />
+      <Button fx:id="genereFile1" layoutX="443.0" layoutY="586.0" mnemonicParsing="false" onMouseClicked="#genereFile" prefHeight="25.0" prefWidth="232.0" text="cree fichier finale" />
+      <Text layoutX="309.0" layoutY="555.0" strokeType="OUTSIDE" strokeWidth="0.0" text="nombre de viremenet  Saisie:" wrappingWidth="160.16015625" />
+      <Text fx:id="nbrVirementSaisie" layoutX="470.0" layoutY="555.0" strokeType="OUTSIDE" strokeWidth="0.0" />
+      <Text fx:id="montantSaisie" layoutX="390.0" layoutY="506.0" strokeType="OUTSIDE" strokeWidth="0.0" />
+      <Label layoutX="590.0" layoutY="542.0" text="Donneur : " />
+      <Label fx:id="donneurName" layoutX="661.0" layoutY="542.0" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="695.0" prefWidth="900.0" stylesheets="@style.css" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.poste.virement.DashboardController">
+    <VBox alignment="TOP_CENTER" prefHeight="434.0" prefWidth="241.0" spacing="15.0" style="-fx-background-color: #404e67;" AnchorPane.bottomAnchor="0.0" AnchorPane.topAnchor="0.0">
+        <children>
+         <HBox alignment="CENTER_RIGHT" prefHeight="60.0" prefWidth="241.0">
+            <children>
+               <ImageView fitHeight="60.0" fitWidth="57.0" pickOnBounds="true" preserveRatio="true">
+                  <image>
+                     <Image url="@images/poste_logo.jpg" />
+                  </image>
+               </ImageView>
+               <Label prefHeight="54.0" prefWidth="144.0" text="Virement" textFill="WHITE">
+                  <padding>
+                     <Insets left="15.0" />
+                  </padding>
+               </Label>
+            </children>
+            <VBox.margin>
+               <Insets bottom="10.0" />
+            </VBox.margin>
+         </HBox>
+            <Button fx:id="btnDashboard" alignment="BASELINE_LEFT" graphicTextGap="22.0" mnemonicParsing="false" onAction="#handleClicks" onMouseClicked="#dashboard" prefHeight="43.0" prefWidth="256.0" styleClass="buttonMenu" stylesheets="@style.css" text="Dashboard" textFill="#0d0d0d">
+                <graphic>
+                    <ImageView fitHeight="29.0" fitWidth="33.0" pickOnBounds="true" preserveRatio="true">
+                        <image>
+                            <Image url="@images/home.png" />
+                        </image>
+                    </ImageView>
+                </graphic>
+                <opaqueInsets>
+                    <Insets />
+                </opaqueInsets>
+                <VBox.margin>
+                    <Insets />
+                </VBox.margin>
+                <padding>
+                    <Insets left="50.0" />
+                </padding>
+            </Button>
+            <Button fx:id="btnPoste" alignment="BASELINE_LEFT" graphicTextGap="22.0" mnemonicParsing="false" onAction="#handleClicks" onMouseClicked="#posteTransfer" prefHeight="42.0" prefWidth="259.0" styleClass="buttonMenu" stylesheets="@style.css" text="virement simple">
+                <graphic>
+                    <ImageView fitHeight="29.0" fitWidth="29.0" pickOnBounds="true" preserveRatio="true">
+                        <image>
+                            <Image url="@images/money-transfer.png" />
+                        </image>
+                    </ImageView>
+                </graphic>
+                <padding>
+                    <Insets left="50.0" />
+                </padding>
+            </Button>
+         <Button fx:id="btnVirSal" alignment="BASELINE_LEFT" graphicTextGap="22.0" layoutX="10.0" layoutY="163.0" mnemonicParsing="false" onAction="#handleClicks" onMouseClicked="#VirSal" prefHeight="42.0" prefWidth="259.0" styleClass="buttonMenu" stylesheets="@style.css" text="virement multiple">
+            <graphic>
+               <ImageView fitHeight="29.0" fitWidth="29.0" pickOnBounds="true" preserveRatio="true">
+                  <image>
+                     <Image url="@images/money-transfer.png" />
+                  </image>
+               </ImageView>
+            </graphic>
+            <padding>
+               <Insets left="50.0" />
+            </padding>
+         </Button>
+         <Button fx:id="btnList1" alignment="BASELINE_LEFT" graphicTextGap="22.0" mnemonicParsing="false" onAction="#handleClicks" onMouseClicked="#listTransfer" prefHeight="42.0" prefWidth="259.0" styleClass="buttonMenu" stylesheets="@style.css" text="liste virement">
+            <graphic>
+               <ImageView fitHeight="43.0" fitWidth="33.0" pickOnBounds="true" preserveRatio="true">
+                  <image>
+                     <Image url="@images/data-transfer.png" />
+                  </image>
+               </ImageView>
+            </graphic>
+            <padding>
+               <Insets left="50.0" />
+            </padding>
+         </Button>
+            <Button fx:id="btnVirAuto" alignment="BASELINE_LEFT" graphicTextGap="22.0" mnemonicParsing="false" onAction="#handleClicks" onMouseClicked="#virAuto" prefHeight="42.0" prefWidth="259.0" styleClass="buttonMenu" stylesheets="@style.css" text="virement automatique">
+                <graphic>
+                    <ImageView fitHeight="43.0" fitWidth="33.0" pickOnBounds="true" preserveRatio="true">
+                        <image>
+                            <Image url="@images/data-transfer.png" />
+                        </image>
+                    </ImageView>
+                </graphic>
+                <padding>
+                    <Insets left="50.0" />
+                </padding>
+            </Button>
+            <Button fx:id="btnSettings" alignment="BASELINE_LEFT" graphicTextGap="22.0" mnemonicParsing="false" onAction="#handleClicks" onMouseClicked="#settings" prefHeight="42.0" prefWidth="259.0" styleClass="buttonMenu" stylesheets="@style.css" text="Settings">
+                <graphic>
+                    <ImageView fitHeight="26.0" fitWidth="29.0" pickOnBounds="true" preserveRatio="true">
+                        <image>
+                            <Image url="@images/settings.png" />
+                        </image>
+                    </ImageView>
+                </graphic>
+                <padding>
+                    <Insets left="50.0" />
+                </padding>
+            </Button>
+            <Button fx:id="btnSignout" alignment="BASELINE_LEFT" graphicTextGap="22.0" mnemonicParsing="false" onMouseClicked="#SignOut" prefHeight="42.0" prefWidth="259.0" styleClass="buttonMenu" stylesheets="@style.css" text="Sign Out">
+                <graphic>
+                    <ImageView fitHeight="25.0" fitWidth="22.0" pickOnBounds="true" preserveRatio="true">
+                        <image>
+                            <Image url="@images/exit.png" />
+                        </image>
+                    </ImageView>
+                </graphic>
+                <padding>
+                    <Insets left="50.0" />
+                </padding>
+            </Button>
+        </children>
+      <padding>
+         <Insets top="10.0" />
+      </padding>
+    </VBox>
+   <Pane layoutX="241.0" prefHeight="66.0" prefWidth="659.0" style="-fx-background-color: #EBE2E2;" styleClass="header">
+      <children>
+          <ImageView fitHeight="54.0" fitWidth="69.0" layoutX="402.0" layoutY="8.0" pickOnBounds="true" preserveRatio="true">
+              <image>
+                  <Image url="@images/jimmy-fallon.png" />
+              </image>
+          </ImageView>
+         <Label layoutX="464.0" layoutY="25.0" prefHeight="17.0" prefWidth="73.0" text="Jimmy Fallon" />
+         <ImageView fitHeight="17.0" fitWidth="15.0" layoutX="568.0" layoutY="27.0" pickOnBounds="true" preserveRatio="true">
+             <image>
+                 <Image url="@images/angle-petit-bas.png" />
+             </image>
+         </ImageView>
+         <ImageView fx:id="notificationIcon" fitHeight="17.0" fitWidth="15.0" layoutX="361.0" layoutY="27.0" onMouseClicked="#notifClicked" pickOnBounds="true" preserveRatio="true">
+            <image>
+               <Image url="@images/cloche.png" />
+            </image>
+         </ImageView>
+          <TextField layoutX="118.0" layoutY="21.0" prefHeight="27.0" prefWidth="183.0" promptText="search" styleClass="search" />
+         <ImageView fitHeight="17.0" fitWidth="15.0" layoutX="276.0" layoutY="27.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+               <Image url="@images/chercher.png" />
+            </image>
+         </ImageView>
+      </children>
+      <cursor>
+         <Cursor fx:constant="N_RESIZE" />
+      </cursor>
+   </Pane>
+   <AnchorPane fx:id="content" layoutX="239.0" layoutY="66.0" prefHeight="369.0" prefWidth="659.0" />
+</AnchorPane>
